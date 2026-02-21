@@ -1,1 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Darker Grotesque", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-gabana-blue: #1038f9;
+  --color-gabana-light: #8da8ff;
+  --color-gabana-white: #FFFFFF;
+}
